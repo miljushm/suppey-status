@@ -1,14 +1,14 @@
 {
-  "tickera": "🔴",
-  "tickera_kod": "0",
+  "tickera": "🟢",
+  "tickera_kod": "200",
   "venuera": "🟢",
   "venuera_kod": "200",
   "restrict": "🟢",
   "restrict_kod": "200",
   "fythemes": "🟢",
   "fythemes_kod": "200",
-  "fyplugins": "🔴",
-  "fyplugins_kod": "0",
-  "skora": "3/5",
-  "stanje": "2 sajta pala"
+  "fyplugins": "🟢",
+  "fyplugins_kod": "200",
+  "skora": "5/5",
+  "stanje": "svi sajtovi rade"
 }
